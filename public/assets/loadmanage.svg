@@ -1,0 +1,14 @@
+svg
+<svg width="40" height="40" viewBox="0 0 40 40">
+  <!-- Lightning bolt -->
+  <path d="M20 25 L25 30 L30 25 L25 20 Z" stroke="#000" stroke-width="2" fill="none"/>
+  
+  <!-- Load 1 -->
+  <rect x="10" y="15" width="5" height="10" fill="#fff"/>
+  
+  <!-- Load 2 -->
+  <rect x="17" y="15" width="5" height="10" fill="#fff"/>
+  
+  <!-- Load 3 -->
+  <rect x="24" y="15" width="5" height="10" fill="#fff"/>
+</svg>
