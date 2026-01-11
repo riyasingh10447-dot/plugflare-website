@@ -1,6 +1,6 @@
 import Navbar from "../components/navbar"
 
-import BlogList from "../components/blogs/list"
+import BlogList from "../components/Blogs/list"
 import CTA2Section from "../components/home/cta2"
 import Footer from "../components/home/footer"
 
